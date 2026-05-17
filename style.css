@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 100%;
+    padding: 20px;
+}
+.card{
+    background: white;
+    max-width: 450px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card h2{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.card p{
+    text-align: ceneter;
+    margin-bottom: 25px;
+    color: gray;
+}
+.input-group i{
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    color: gray;
+}
+.input-group input,
+.input-group select{
+    width: 100%;
+    padding: 12px 40px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.valid{
+    border-color: green !important;
+}
+
+.invalid{
+    border-color: red !important;
+}
+
+.error{
+    color: red;
+    font-size: 13px;
+    margin-top: 5px;
+    display: block;
+}
+.button-group{
+    margin-top: 20px;
+}
+.button-group button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4facfe;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+.button-group button:hover{
+    background-color: #008cff;
+}
+button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #4facfe;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:disabled{
+    background: gray;
+    cursor: not-allowed;
+
+}
+button:hover:not(:disabled){
+    background: 008cff;
+}
+#strength{
+    margin-top: 5px;
+    font-size: 14px;
+}
+#loader{
+    margin-top: 15px;
+    text-align: center;
+    color: 008cff;
+    font-weight: bold;
+}
+
+#successMsg{
+    margin-top: 15px;
+    text-align: center;
+    color: green;
+    font-weight: bold;
+}
+#togglePassword{
+    position: absolute;
+    right: 12px;
+    top: 14px;
+    cursor: pointer;
+}
+
+@media(max-width: 500px){
+    .card{
+        padding: 20px;
+    }
+}
