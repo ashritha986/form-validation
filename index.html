@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTasks Portal - Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>SmartTasks Portal</h2>
+            <p>Create Your Account</p>
+            <form id="registrationForm" novalidate>
+                <div class="input-group">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="fullname" placeholder="Full Name">
+                    <small class = "error"></small>
+
+                </div>
+                <div class="input-group">
+                     <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="email" placeholder="Email Address">
+                    <small class = "error"></small>
+
+                </div>
+                <div class="input-group">
+                     <i class="fa-solid fa-phone"></i>
+                    <input type="text" id="mobile" placeholder="Mobile Number">
+                    <small class = "error"></small>
+
+                </div>
+                <div class="input-group">
+                     <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="password" placeholder="password">
+                    <span id="togglePassword"><i class= "fa-solid fa-eye"></i></span>
+                    <small class = "error"></small>
+                    <div id = "strength"></div>
+
+                </div>
+                <div class="input-group">
+                     <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="confirmPassword" placeholder="Confirm Password">
+                    <small class = "error"></small>
+
+                </div>
+                <div class="radio-group">
+                    <label>Gender:</label>
+                    <input type="radio" name="gender" value="Male">Male
+                    <input type="radio" name="gender" value="Female">Female
+                    <small id = "genderError" class="error"></small>
+                </div>
+
+                <div class="input-group">
+                    <input type="date" id = "dob">
+                    <small class="error"></small>
+                </div>
+                <div class="input-group">
+                    <select id="city">
+                        <option value = "">Select City</option>
+                        <option> Hyderabad</option>
+                        <option> Bangalore</option>
+                        <option> Chennai</option>
+                        <option> Mumbai</option>
+                        <option> Pune</option>
+                    </select>
+                    <small class = "error"></small>
+
+                </div>
+                <div class="terms">
+                    <input type = "checkbox" id = "terms">
+                    <label> I accept Terms & Conditions </label>
+                        <small id = "termsError"  class="error"></small>
+                   
+                </div >
+                <div class = "button-group">
+                <button type = "submit" id ="registerBtn">Register </button>
+               </div>
+              <div id = "loader"></div>
+              <div id = "successMsg"></div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
